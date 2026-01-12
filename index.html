@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="株式会社CSDマーケティング"/>
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Sawarabi+Gothic" 
+    rel="stylesheet"
+    />
+    <title>株式会社CSDマーケティング</title>
+</head>
+<body>
+    <!--header  -->
+  <header id="header"> 
+    <h1 class="site-title"> 
+        <a href="#">CSD</a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+            <a 
+            href="https://www.twitter.com" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            ><img src="./img/twitter.png" alt="Twitter" class="icon"
+            ></a>
+        </li>
+      </ul>  
+    </nav>
+  </header>    
+
+  <!-- main -->
+  <div id="main">
+    <picture>
+        <source media="(max-width: 600px;)" srcset="./img/main-sp.jpg" />
+        <img src="./img/main-pc.jpg" alt=""/>
+    </picture>
+  </div>
+
+  <!-- about -->
+   <section id="about" class="wrapper">
+    <h2 class="sec-title">About</h2>
+    <ul>
+        <li>株式会社CSDマーケティング</li>
+        <li>マーケプロデュース事業</li>
+        <li>WEBコンテンツクリエイト事業</li>
+        <li>セミナープロデュース事業</li>
+   </ul>
+   <p>集客と売上に直結するデジタルサービスをプロのマーケッター視点でご提供します</p>
+   </section>
+
+   <!-- works -->
+    <section id="works" class="wrapper">
+        <h2 class="sec-title">Works</h2>
+        <ul>
+            <li><img src="./img/works1.jpg" alt="works1"></li>
+            <li><img src="./img/works2.jpg" alt="works1"></li>
+            <li><img src="./img/works3.jpg" alt="works1"></li>
+            <li><img src="./img/works4.jpg" alt="works1"></li>
+            <li><img src="./img/works5.jpg" alt="works1"></li>
+            <li><img src="./img/works6.jpg" alt="works1"></li>
+            <li><img src="./img/works3.jpg" alt="works1"></li>
+            <li><img src="./img/works4.jpg" alt="works1"></li>
+            <li><img src="./img/works1.jpg" alt="works1"></li>
+        </ul>
+    </section>
+
+    <!-- news -->
+    <section id="news" class="wrapper">
+      <h2 class="sec-title">News</h2>
+      <dl>
+        <dt>2022/03/29</dt>
+        <dd>マーケプロデュース事業を開始し、集客設計から導線づくり、販売まで一貫して支援できる体制を整えました。</dd>
+        <dt>2023/04/10</dt>
+        <dd>WEBコンテンツクリエイト事業を開始し、LP・バナー・記事などの制作を通じて発信と成約の強化をサポートします。</dd>
+        <dt>2024/10/01</dt>
+        <dd>週セミナープロデュース事業を開始し、企画設計から告知、当日の運営までスムーズに進行できるようご支援します。</dd>
+        <dt>2025/07/20</dt>
+        <dd>上記3事業を連携し、集客→教育→販売までの流れをワンストップで構築できる提供形態にアップデートしました。</dd>
+      </dl> 
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="wrapper">
+      <h2 class="sec-title">Contact</h2>
+      <p>お問い合わせは以下のフォームから</p>
+      <form action="#" method="post">
+       <dl>
+        <dt><label for="name">お名前</label></dt>
+        <dd><input type="text" id="name"></dd>
+        <dt><label for="email">メールアドレス</label></dt>
+        <dd><input type="email" id="email"></dd>
+        <dt><label for="content">内容</label></dt>
+        <dd><textarea id="content" cols="10" rows="10"></textarea></dd>
+       </dl> 
+       <div class="button"><input type="submit" value="送信"/></div>
+      </form>
+    </section>
+</body>
+</html>
